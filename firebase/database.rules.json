@@ -1,0 +1,26 @@
+{
+  "rules": {
+    "galon": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "control": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "system": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "devices": {
+      "$device_id": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+    "history": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    }
+  }
+}

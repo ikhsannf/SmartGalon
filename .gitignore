@@ -1,0 +1,33 @@
+# Arduino/ESP32 build directories
+/firmware/build/
+/firmware/secrets.h
+/firmware/secrets.sh
+
+# Firebase Private Keys & Service Accounts
+/firebase/*.json
+!/firebase/database.rules.json
+
+# Flutter build directories & cache
+/app/.dart_tool/
+/app/.flutter-plugins
+/app/.flutter-plugins-dependencies
+/app/.packages
+/app/build/
+/app/android/local.properties
+/app/android/key.properties
+/app/android/app/google-services.json
+/app/ios/Runner/GoogleService-Info.plist
+
+# Environment variables & secrets
+.env
+.env.*
+
+# IDEs & System files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
