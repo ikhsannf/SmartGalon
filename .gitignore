@@ -7,6 +7,9 @@
 /firebase/*.json
 !/firebase/database.rules.json
 
+# Agent configs
+/.agents/
+
 # Flutter build directories & cache
 /app/.dart_tool/
 /app/.flutter-plugins
